@@ -1,7 +1,7 @@
 {
   "papers": [
     { "file": "计算机基础.json", "folder": "计算机" },
-    { "file": "2024级数学转段题库_FISHQUIZ", "folder": "数学" },
+    { "file": "2024级数学转段题库_FISHQUIZ.txt", "folder": "数学" },
     { "file": "数学/函数.json", "folder": "数学" }
   ]
 }
