@@ -1,7 +1,7 @@
 {
   "papers": [
     { "file": "语文（2024转段）.txt", "folder": "语文" },
-    { "file": "2024级数学转段题库_FISHQUIZ.txt", "folder": "数学" },
+    { "file": "数学（2024转段）.txt", "folder": "数学" },
     { "file": "英语（2024转段）.txt", "folder": "英语" }
   ]
 }
