@@ -1,0 +1,1142 @@
+===FISHQUIZ v2===
+TITLE:2027转段英语试题库
+DESC:转段复习英语题库，包含单选、阅读、补全对话、短文填空、书面表达
+TYPE:SINGLE
+Q:— Look! ______ the children ______ up rubbish in the park?
+— Yes, they are.
+A. Do; pick
+B. Did; pick
+C. Are; picking
+D. Were; picking
+ANS:C
+---
+TYPE:SINGLE
+Q:To most people, home ____ love and warmth.
+A. puts on
+B. stands for
+C. takes off
+D. looks up
+ANS:B
+---
+TYPE:SINGLE
+Q:You ____ smoke in the reading room. It’s against the rules.
+A. needn’t
+B. mustn’t
+C. shouldn’t
+D. may not
+ANS:B
+---
+TYPE:SINGLE
+Q:—Would you mind my opening the window?
+—____ It’s a little cold here.
+A. Of course not.
+B. Better not.
+C. Yes, please.
+D. Never mind.
+ANS:B
+---
+TYPE:SINGLE
+Q:The girl ____ is standing there is our new English teacher.
+A. Which
+B. who
+C. whom
+D. whose
+ANS:B
+---
+TYPE:SINGLE
+Q:The teacher asked ____ late for class again.
+A. not be
+B. not to be
+C. don’t be
+D. to not be
+ANS:B
+---
+TYPE:SINGLE
+Q:—How is it going with your internship?
+— ____
+A. I don’t know the place.
+B. So far so good.
+C. Sure, tell me more about it.
+D. Of course.
+ANS:A
+---
+TYPE:SINGLE
+Q:There ____ a pen and two notebooks on the desk.
+A. is
+B. are
+C. has
+D. have
+ANS:B
+---
+TYPE:SINGLE
+Q: My brother usually ____ up at six thirty on weekdays.
+A. get
+B. gets
+C. got
+D. getting
+ANS:A
+---
+TYPE:SINGLE
+Q:—____ is the new bag?
+—It’s eighty yuan.
+A. How many
+B. How much
+C. How long
+D. How often
+ANS:C
+---
+TYPE:SINGLE
+Q:_____hard the volunteers are working!
+A. How
+B. How a
+C. What
+D.  What a
+ANS:A
+---
+TYPE:SINGLE
+Q:The girl ____ the litter on the ground and threw it into the dustbin.
+A. rang up
+B. made up
+C. picked up
+D. cheered up
+ANS:C
+---
+TYPE:SINGLE
+Q:Where should Li Ming have his internship if he wants to be a tour guide?
+A. In a hospital
+B. In a kindergarten
+C. In a 4S shop
+D. In a travel agency
+ANS:D
+---
+TYPE:SINGLE
+Q:We will have a sports meeting if it ____ tomorrow.
+A. won’t rain
+B. doesn’t rain
+C. isn’t rain
+D. didn’t rain
+ANS:B
+---
+TYPE:SINGLE
+Q:Many old buildings ____ well in our hometown.
+A. protect
+B. protected
+C. are protected
+D. were protecting
+ANS:C
+---
+TYPE:SINGLE
+Q: Mr. Brown ____ slowly along a narrow road when he saw a wild duck.
+A. is walking
+B. was walking
+C. walks
+D. has walked
+ANS:B
+---
+TYPE:SINGLE
+Q: Where will the football game be held?
+Football game
+Between the Sunny Club and the Youth Club
+At the City Stadium
+On Friday, May 18
+7:00 p.m.—9:00 p.m.
+All football lovers are welcome!
+A．At the Sunny Club
+B．At the Youth Club.
+C．At the City Stadium
+D．At the City Park.
+ANS:C
+---
+TYPE:SINGLE
+Q: —____ useful app it is!
+—Indeed. AI has changed our life.
+A. How
+B. What
+C. What a
+D. What an
+ANS:C
+---
+TYPE:SINGLE
+Q:—Would you like to go out for a picnic?
+—_______, but I must write the e‑mail now.
+A.Sorry
+B.Please
+C.I'd love to
+D.No, I wouldn't
+ANS:C
+---
+TYPE:SINGLE
+Q:She likes ____ English songs in her free time.
+A. sing
+B. singing
+C. sang
+D. sings
+ANS:B
+---
+TYPE:SINGLE
+Q: Hey, boys and girls! Here comes lunch. Help ____.
+A.yourselves
+B.  you
+C. your
+D. yourself
+ANS:A
+---
+TYPE:SINGLE
+Q:After        for two hours, the boys stopped        a short rest.
+A. to work; to have
+B. to work; having
+C. working; to have
+D. working; having
+ANS:C
+---
+TYPE:SINGLE
+Q:I enjoy listening to music, but I can’t ______ much money on it.
+A. cost
+B. spend
+C. pay
+D. take
+ANS:B
+---
+TYPE:SINGLE
+Q:Tom said that the moon ___________ around the earth.
+A. turn
+B. turns
+C. turned
+D. was turning
+ANS:B
+---
+TYPE:SINGLE
+Q:The weather is neither too cold ________too hot .
+A. and
+B. but
+C . or
+D. nor
+ANS:D
+---
+TYPE:SINGLE
+Q:—I’m afraid I can’t go to your party. I have to look after my grandma.
+—____
+A. It’s my pleasure.
+B. That’s a pity.
+C. Don’t worry.
+D. You are welcome.
+ANS:B
+---
+TYPE:SINGLE
+Q:Not only my sister but also I ____ interested in English.
+A. am
+B. is
+C. are
+D. be
+ANS:A
+---
+TYPE:SINGLE
+Q:—Whose notebook is this?
+—It ____ be Tom’s. His name is on the cover.
+A. can
+B. must
+C. may
+D. might
+ANS:B
+---
+TYPE:SINGLE
+Q:—Could you tell me ____ the nearest bus stop is?
+—Go straight and turn right.
+A. how
+B. what
+C. where
+D. when
+ANS:C
+---
+TYPE:SINGLE
+Q:The work ____ in two hours. Please wait patiently.
+A. finishes
+B. finished
+C. will finish
+D. will be finished
+ANS:D
+---
+TYPE:SINGLE
+Q: We are looking forward to ____ our new teacher.
+A. meet
+B. meeting
+C. met
+D. meets
+ANS:B
+---
+TYPE:SINGLE
+Q: ____ jiaozi during the Spring Festival is a traditional custom in northern China.
+A. Eat
+B. Eating
+C. Eaten
+D. Eats
+ANS:B
+---
+TYPE:SINGLE
+Q: —What’s your plan for Mother’s Day?
+—We’ll have a family party ____ theme is “Thank you, Mum”.
+A. who
+B. which
+C. where
+D. whose
+ANS:D
+---
+TYPE:SINGLE
+Q: Jane is active and outgoing ____ her twin sister Kate is shy and quiet.
+A. or
+B. so
+C. for
+D. while
+ANS:D
+---
+TYPE:SINGLE
+Q:This is ____ useful dictionary. I bought it last week.
+A.a
+B. an
+C. the
+D. /
+ANS:A
+---
+TYPE:SINGLE
+Q: —Only three hours to Beijing?
+—Yes. New technologies ____ make travel easier and faster.
+A. do
+B. does
+C. have
+D. has
+ANS:A
+---
+TYPE:SINGLE
+Q: I would like to have some ______for lunch .
+A.beefs
+B.apple
+C.breads
+D. eggs
+ANS:D
+---
+TYPE:SINGLE
+Q:You'd better________.
+A. not smoke
+B. not smoking
+C. not to smoke
+D. not to smoking
+ANS:A
+---
+TYPE:SINGLE
+Q:  _______ beautiful flowers they planted !
+A. What
+B. How
+C. How a
+D. What a
+ANS:A
+---
+TYPE:SINGLE
+Q:—____ do you take the English course? —Twice a week.
+A. How long
+B. How soon
+C. How often
+D. How far
+ANS:C
+---
+TYPE:SINGLE
+Q:-- May I see your passport, please?
+-- _______ .
+A. Here you are.
+B. Thanks.
+C. Just a moment.
+D. I’d like to check in.
+ANS:A
+---
+TYPE:SINGLE
+Q: ________you practice,________your English will be.
+A. The many; the good
+B. The more; the better
+C. The most; the best
+D. The much; the good
+ANS:B
+---
+TYPE:SINGLE
+Q:He ____ in this factory since he left school three years ago.
+A. works
+B. worked
+C. has worked
+D. will work
+ANS:C
+---
+TYPE:SINGLE
+Q:________ well he is dancing!
+A．What a
+B．What
+C．How a
+D．How
+ANS:D
+---
+TYPE:SINGLE
+Q:M y _______subject is English because I think it is very useful.
+A.favorite
+B. least
+C.worst
+D.first
+ANS:A
+---
+TYPE:SINGLE
+Q:— How do you feel facing real guests?
+— It was a _______ at the beginning.
+A. challenge
+B. challenging
+C. challenges
+D. challenged
+ANS:A
+---
+TYPE:SINGLE
+Q:There_____ a pair of shoes, a T‑shirt and a bag on the ground now.
+A. were
+B. should
+C. are
+D. is
+ANS:D
+---
+TYPE:SINGLE
+Q: The young girl did not look _____.
+A. happy
+B. hard
+C. happily
+D. beautifully
+ANS:A
+---
+TYPE:SINGLE
+Q: They________ computer games when I saw them.
+A. not played
+B. not play
+C. were not playing
+D. are not playing
+ANS:C
+---
+TYPE:SINGLE
+Q:—How do you go to work every day?
+—____ bus.
+A. By
+B. On
+C. In
+D. With
+ANS:A
+---
+TYPE:SINGLE
+Q: —What should I pay attention to?
+— ____
+A. It will take about one week.
+B. Don’t mention it.
+C. Since 2 days ago.
+D. You should avoid heavy food.
+ANS:D
+---
+TYPE:SINGLE
+Q:Look! The students ____ basketball on the playground.
+A. play
+B. plays
+C. are playing
+D. played
+ANS:C
+---
+TYPE:SINGLE
+Q:I want ____ a teacher in the future.
+A. be
+B. to be
+C. being
+D. was
+ANS:B
+---
+TYPE:SINGLE
+Q:Let ‘s _______a healthy lifestyle.
+A. to develop
+B. developing
+C. develop
+D. developed
+ANS:C
+---
+TYPE:SINGLE
+Q:A lot of trees ____ on the hill last spring.
+A. Plant
+B. planted
+C. were planted
+D. are planted
+ANS:C
+---
+TYPE:SINGLE
+Q:-Where __________ your mother from?
+‑She ___________from Hangzhou, Zhejiang Province.
+A. does; comes
+B. is; come
+C. does; is
+D. is; comes
+ANS:D
+---
+TYPE:SINGLE
+Q: Let me___________my best friend Jerry to you.
+A.speak
+B.introduce
+C.talk
+D.think
+ANS:B
+---
+TYPE:SINGLE
+Q:I want ____ a teacher in the future.
+A. be
+B. to be
+C. being
+D. was
+ANS:B
+---
+TYPE:SINGLE
+Q:—Have you ever taken a part‑time job?
+—____ But I plan to try this summer.
+A. Yes, I have.
+B. No, I haven’t.
+C. Yes, I did.
+D. No, I didn’t
+ANS:B
+---
+TYPE:SINGLE
+Q:—Mum, I set a new 100‑meter school record in the sports meeting!
+—____! I’m proud of you!
+A. Never mind
+B. Watch out
+C. Congratulations
+D. What a pity
+ANS:C
+---
+TYPE:SINGLE
+Q: —Mr. Black, shall we meet at 10 o’clock tomorrow morning?
+‑I’m afraid I won’t be ____ then.
+A. alike
+B. available
+C. automatic
+D. annual
+ANS:B
+---
+TYPE:SINGLE
+Q:My parents told me ____ too much time playing computer games.
+A. not spend
+B. not to spend
+C. don’t spend
+D. to not spend
+ANS:B
+---
+TYPE:SINGLE
+Q: Jack is _______ in the history of paper in China.
+A. interest
+B.interesting
+C. interested
+D. interests
+ANS:C
+---
+TYPE:SINGLE
+Q:I prefer reading books ____ watching TV in my free time.
+A. than
+B. to
+C. for
+D. with
+ANS:B
+---
+TYPE:SINGLE
+Q:She has two friends. One is from Shandong, ____ is from Jiangsu.
+A. other
+B. another
+C. the other
+D. others
+ANS:C
+---
+TYPE:SINGLE
+Q: I don't understand _______ you said.
+A. when
+B. that
+C. where
+D. what
+ANS:D
+---
+TYPE:SINGLE
+Q:Xu Xiake had to  ____________ his mother.
+A. take care of
+B.set off
+C.pass through
+D.interested in
+ANS:A
+---
+TYPE:SINGLE
+Q:There is little water in the bottle, ____?
+A. is there
+B. isn’t there
+C. is it
+D. isn’t it
+ANS:A
+---
+TYPE:SINGLE
+Q:He has ____ friends here, so he often feels lonely.
+A. few
+B. a few
+C. little
+D. a little
+ANS:A
+---
+TYPE:SINGLE
+Q:The meeting will be held ____ the morning of December 10th.
+A. in
+B. on
+C. at
+D. for
+ANS:B
+---
+TYPE:SINGLE
+Q:Mum, hurry up! Someone ________. Please pick up the phone.
+A. has called
+B. is calling
+C. called
+D. calling
+ANS:B
+---
+TYPE:SINGLE
+Q:—Good afternoon. ________ ?
+‑Yes. We’d like some mutton dumplings, please.
+A.May I take your order
+B.May I come in
+C.Where are you from
+D.What size do you have
+ANS:A
+---
+TYPE:SINGLE
+Q:We often __________ on the playground.
+A.play
+B.playing
+C.plays
+D.Played
+ANS:A
+---
+TYPE:SINGLE
+Q: -- ____drive so fast, Jack! It’s very dangerous .
+-- Sorry， I won’t .
+A. Not
+B. Don’t
+C. No
+D. Doesn’t
+ANS:B
+---
+TYPE:SINGLE
+Q:— How do you celebrate the Mid‑Autumn Festival?
+— _________
+A．We usually eat mooncakes and admire the full moon.
+B．I don’t like traditional festivals.
+C．It’s on the 15th day of the 8th lunar month.
+D．We should protect our traditions.
+ANS:A
+---
+TYPE:SINGLE
+Q:___________ important the meeting is!
+A．How an
+B．What an
+C．How
+D．What a
+ANS:C
+---
+TYPE:SINGLE
+Q: The interns should ______ a three‑party‑agreement before internship.
+A. sign
+B. signs
+C. signed
+D. signal
+ANS:A
+---
+TYPE:SINGLE
+Q:— I’ll visit the West Lake with my parents tomorrow.
+— _____.
+A. That’s funny
+B. Have a good time
+C. Congratulations
+D. I’m glad to hear that
+ANS:B
+---
+TYPE:SINGLE
+Q:—_______do you plan to stay there as a volunteer?
+‑About half a year.
+A. How long
+B. How soon
+C. How far
+D. How about
+ANS:A
+---
+TYPE:SINGLE
+Q: _________interesting work it is to be a volunteer!
+A. What an
+B. How
+C. What
+D. How an
+ANS:C
+---
+TYPE:SINGLE
+Q:You ____ run in the hallway. It’s dangerous.
+A.should
+B. shouldn’t
+C. can
+D. may
+ANS:B
+---
+TYPE:SINGLE
+Q:—What kind of volunteer work do you want to do?
+— ____
+A. That’s very kind of you!
+B. I’d like to work with you.
+C. I want to teach children in poor mountain areas.
+D. I am good at communicating with others.
+ANS:C
+---
+TYPE:SINGLE
+Q:—Are there any notebooks on the desk?
+‑Yes, _____________ .
+A.there are
+B.they are
+C. there is
+D.it is
+ANS:A
+---
+TYPE:SINGLE
+Q:—What’s your plan for the coming holiday?
+‑I ____ visit some places of cultural interest.
+A.am going to
+B. was going to
+C.have gone
+D. had gone
+ANS:A
+---
+TYPE:SINGLE
+Q:—Would you mind my turning down the radio?
+—____ I’m preparing for the English test.
+A.Of course not.
+B. Better not.
+C. Yes, please.
+D. That’s all right.
+ANS:A
+---
+TYPE:SINGLE
+Q:Good manners are very important in our daily life. Here are some rules for you. When you meet people, remember to greet them politely. Say “hello” or “nice to meet you”. If you want to ask for help, use “could you please…” instead of asking directly. When you receive help, don’t forget to say “thank you”. When you are eating, try not to make loud noises. If you need to leave the table, tell others first. In public places, keep your voice down. Don’t push others when you wait in line. Good manners show your respect for others. People will feel comfortable and happy to stay with you. Good manners can help you make more friends and get along well with people around you.
+31.What is the main idea of this passage?
+A. How to make friends.
+B. The importance of good manners.
+C. Rules in the classroom.
+D. Ways to greet strangers.
+ANS:B
+---
+TYPE:SINGLE
+Q:Good manners are very important in our daily life. Here are some rules for you. When you meet people, remember to greet them politely. Say “hello” or “nice to meet you”. If you want to ask for help, use “could you please…” instead of asking directly. When you receive help, don’t forget to say “thank you”. When you are eating, try not to make loud noises. If you need to leave the table, tell others first. In public places, keep your voice down. Don’t push others when you wait in line. Good manners show your respect for others. People will feel comfortable and happy to stay with you. Good manners can help you make more friends and get along well with people around you.
+32. What should you say when you want others to help you politely?
+A. Help me!
+B. Could you please help me?
+C. Give me a hand now.
+D. I need your help.
+ANS:B
+---
+TYPE:SINGLE
+Q:Good manners are very important in our daily life. Here are some rules for you. When you meet people, remember to greet them politely. Say “hello” or “nice to meet you”. If you want to ask for help, use “could you please…” instead of asking directly. When you receive help, don’t forget to say “thank you”. When you are eating, try not to make loud noises. If you need to leave the table, tell others first. In public places, keep your voice down. Don’t push others when you wait in line. Good manners show your respect for others. People will feel comfortable and happy to stay with you. Good manners can help you make more friends and get along well with people around you.
+33. Which of the following is good behavior?
+A. Talk loudly in the library.
+B. Push others while waiting.
+C. Say thank you after getting help.
+D. Make noise while eating.
+ANS:C
+---
+TYPE:SINGLE
+Q:Good manners are very important in our daily life. Here are some rules for you. When you meet people, remember to greet them politely. Say “hello” or “nice to meet you”. If you want to ask for help, use “could you please…” instead of asking directly. When you receive help, don’t forget to say “thank you”. When you are eating, try not to make loud noises. If you need to leave the table, tell others first. In public places, keep your voice down. Don’t push others when you wait in line. Good manners show your respect for others. People will feel comfortable and happy to stay with you. Good manners can help you make more friends and get along well with people around you.
+34. What does the underlined word “respect” mean?
+A. 尊重
+B. 怀疑
+C. 关心
+D. 鼓励
+ANS:A
+---
+TYPE:SINGLE
+Q:Good manners are very important in our daily life. Here are some rules for you. When you meet people, remember to greet them politely. Say “hello” or “nice to meet you”. If you want to ask for help, use “could you please…” instead of asking directly. When you receive help, don’t forget to say “thank you”. When you are eating, try not to make loud noises. If you need to leave the table, tell others first. In public places, keep your voice down. Don’t push others when you wait in line. Good manners show your respect for others. People will feel comfortable and happy to stay with you. Good manners can help you make more friends and get along well with people around you.
+35.Good manners can help us ____.
+A. have more money
+B. get on well with others
+C. learn English quickly
+D. become more outgoing
+ANS:B
+---
+TYPE:SINGLE
+Q:In the United States and Canada, people often invite friends over for a meal, a party, or just for coffee. Here are the kinds of things people always say. "Would you like to come over for dinner this evening？""Hey, we're having a party on Friday. Can you come?" To reply(回复) to an invitation, you can say "Thank you." and accept it, or say "Sorry. " and give an excuse (理由). Sometimes, however, what people say is like an invitation but it is not a real invitation. For example, "Please come over for a drink sometime." or "Let's get together for lunch soon." They are not real invitations because people don't talk about the date or time. They just show that they are trying to be friendly. To reply to these, people just say" Sure, that would be great." or" OK, thank you." So next time when you hear what is like an invitation, listen carefully.
+36. People in the United States and Canada often invite friends over for ________.
+A .a meal
+B .a party
+C .coffee
+D .All of the above.
+ANS:D
+---
+TYPE:SINGLE
+Q:In the United States and Canada, people often invite friends over for a meal, a party, or just for coffee. Here are the kinds of things people always say. "Would you like to come over for dinner this evening？""Hey, we're having a party on Friday. Can you come?" To reply(回复) to an invitation, you can say "Thank you." and accept it, or say "Sorry. " and give an excuse (理由). Sometimes, however, what people say is like an invitation but it is not a real invitation. For example, "Please come over for a drink sometime." or "Let's get together for lunch soon." They are not real invitations because people don't talk about the date or time. They just show that they are trying to be friendly. To reply to these, people just say" Sure, that would be great." or" OK, thank you." So next time when you hear what is like an invitation, listen carefully.
+37. You can't accept your friend's invitation, and how will you reply to the invitation?
+A .Only say "Sorry." to him/her.
+B .Say "Sorry." and give an excuse.
+C .Give no reply to the invitation.
+D .Say "Thank you." to him/her.
+ANS:B
+---
+TYPE:SINGLE
+Q:In the United States and Canada, people often invite friends over for a meal, a party, or just for coffee. Here are the kinds of things people always say. "Would you like to come over for dinner this evening？""Hey, we're having a party on Friday. Can you come?" To reply(回复) to an invitation, you can say "Thank you." and accept it, or say "Sorry. " and give an excuse (理由). Sometimes, however, what people say is like an invitation but it is not a real invitation. For example, "Please come over for a drink sometime." or "Let's get together for lunch soon." They are not real invitations because people don't talk about the date or time. They just show that they are trying to be friendly. To reply to these, people just say" Sure, that would be great." or" OK, thank you." So next time when you hear what is like an invitation, listen carefully.
+38. ________is important in a real invitation.
+A .The date or time
+B .The weather
+C .The person you go with
+D .The food you eat
+ANS:A
+---
+TYPE:SINGLE
+Q:In the United States and Canada, people often invite friends over for a meal, a party, or just for coffee. Here are the kinds of things people always say. "Would you like to come over for dinner this evening？""Hey, we're having a party on Friday. Can you come?" To reply(回复) to an invitation, you can say "Thank you." and accept it, or say "Sorry. " and give an excuse (理由). Sometimes, however, what people say is like an invitation but it is not a real invitation. For example, "Please come over for a drink sometime." or "Let's get together for lunch soon." They are not real invitations because people don't talk about the date or time. They just show that they are trying to be friendly. To reply to these, people just say" Sure, that would be great." or" OK, thank you." So next time when you hear what is like an invitation, listen carefully.
+39. Which is not a real invitation?
+A .Would you like to come over for dinner this evening?
+B .Let's go to the cinema on Tuesday.
+C .Let's go for a drink soon.
+D .We're having a party on Friday. Can you come?
+ANS:C
+---
+TYPE:SINGLE
+Q:In the United States and Canada, people often invite friends over for a meal, a party, or just for coffee. Here are the kinds of things people always say. "Would you like to come over for dinner this evening？""Hey, we're having a party on Friday. Can you come?" To reply(回复) to an invitation, you can say "Thank you." and accept it, or say "Sorry. " and give an excuse (理由). Sometimes, however, what people say is like an invitation but it is not a real invitation. For example, "Please come over for a drink sometime." or "Let's get together for lunch soon." They are not real invitations because people don't talk about the date or time. They just show that they are trying to be friendly. To reply to these, people just say" Sure, that would be great." or" OK, thank you." So next time when you hear what is like an invitation, listen carefully.
+40. Why do people sometimes give an unreal(不是真正的) invitation to their friends?
+A .To tell their friends they are rich.
+B .To show they often have good ideas.
+C .To try to be friendly.
+D .To let their friends remember them.
+ANS:C
+---
+TYPE:SINGLE
+Q:I like playing computer games or listening to music after school. After doing my homework in the evening, I often watch TV with my family. At the weekend, I like playing football with my friends in a park. We often meet at the gate of the park at 9:00 am on Saturday.
+I love sports. I like playing ping‑pong, football and netball. And I’m in a girls’ football team. I also like to meet my friends. We meet every Saturday after playing football. People play football in parks and on the playgrounds all over the UK. It’s a very popular team sport. Netball is a popular girls’ sport. It’s like basketball, but you can’t run with the ball.
+I have many hobbies. I like painting, taking photos and singing. I like playing basketball, too. I play basketball with my friends after school and on weekends. On weekdays (from Monday to Friday), we play on the basketball court at school. We usually play for about an hour before going home. On weekends, we usually play at different parks for all the afternoon.
+26．What does Mike often do after doing homework in the evening?
+A．Plays computer games.
+B．Listens to music.
+C．Watches TV.
+D．Plays football.
+ANS:C
+---
+TYPE:SINGLE
+Q:I like playing computer games or listening to music after school. After doing my homework in the evening, I often watch TV with my family. At the weekend, I like playing football with my friends in a park. We often meet at the gate of the park at 9:00 am on Saturday.
+I love sports. I like playing ping‑pong, football and netball. And I’m in a girls’ football team. I also like to meet my friends. We meet every Saturday after playing football. People play football in parks and on the playgrounds all over the UK. It’s a very popular team sport. Netball is a popular girls’ sport. It’s like basketball, but you can’t run with the ball.
+I have many hobbies. I like painting, taking photos and singing. I like playing basketball, too. I play basketball with my friends after school and on weekends. On weekdays (from Monday to Friday), we play on the basketball court at school. We usually play for about an hour before going home. On weekends, we usually play at different parks for all the afternoon.
+27．Who like(s) playing football?
+A．Mike and Mary.
+B．Mike and Tom.
+C．Mary and Tom.
+D．Only Mike.
+ANS:A
+---
+TYPE:SINGLE
+Q:I like playing computer games or listening to music after school. After doing my homework in the evening, I often watch TV with my family. At the weekend, I like playing football with my friends in a park. We often meet at the gate of the park at 9:00 am on Saturday.
+I love sports. I like playing ping‑pong, football and netball. And I’m in a girls’ football team. I also like to meet my friends. We meet every Saturday after playing football. People play football in parks and on the playgrounds all over the UK. It’s a very popular team sport. Netball is a popular girls’ sport. It’s like basketball, but you can’t run with the ball.
+I have many hobbies. I like painting, taking photos and singing. I like playing basketball, too. I play basketball with my friends after school and on weekends. On weekdays (from Monday to Friday), we play on the basketball court at school. We usually play for about an hour before going home. On weekends, we usually play at different parks for all the afternoon.
+28．What does the underlined word “popular” mean in Chinese?
+A．受欢迎的
+B．昂贵的
+C．受谴责的
+D．危险的
+ANS:A
+---
+TYPE:SINGLE
+Q:I like playing computer games or listening to music after school. After doing my homework in the evening, I often watch TV with my family. At the weekend, I like playing football with my friends in a park. We often meet at the gate of the park at 9:00 am on Saturday.
+I love sports. I like playing ping‑pong, football and netball. And I’m in a girls’ football team. I also like to meet my friends. We meet every Saturday after playing football. People play football in parks and on the playgrounds all over the UK. It’s a very popular team sport. Netball is a popular girls’ sport. It’s like basketball, but you can’t run with the ball.
+I have many hobbies. I like painting, taking photos and singing. I like playing basketball, too. I play basketball with my friends after school and on weekends. On weekdays (from Monday to Friday), we play on the basketball court at school. We usually play for about an hour before going home. On weekends, we usually play at different parks for all the afternoon.
+29．How long may Tom play basketball on Tuesday?
+A．For about half an hour.
+B．For about an hour.
+C．For about two hours.
+D．For about three hours.
+ANS:B
+---
+TYPE:SINGLE
+Q:I like playing computer games or listening to music after school. After doing my homework in the evening, I often watch TV with my family. At the weekend, I like playing football with my friends in a park. We often meet at the gate of the park at 9:00 am on Saturday.
+I love sports. I like playing ping‑pong, football and netball. And I’m in a girls’ football team. I also like to meet my friends. We meet every Saturday after playing football. People play football in parks and on the playgrounds all over the UK. It’s a very popular team sport. Netball is a popular girls’ sport. It’s like basketball, but you can’t run with the ball.
+I have many hobbies. I like painting, taking photos and singing. I like playing basketball, too. I play basketball with my friends after school and on weekends. On weekdays (from Monday to Friday), we play on the basketball court at school. We usually play for about an hour before going home. On weekends, we usually play at different parks for all the afternoon.
+30．Why does the writer write the passage?
+A．To tell us to do sports.
+B．To tell us to study well.
+C．To tell us to study well.
+D．To tell us three people’s hobbies.
+ANS:D
+---
+TYPE:SINGLE
+Q:It is important for us to keep healthy. Here is some useful advice for students. First, have good eating habits. Eat more vegetables and fruit. Don’t eat too much junk food. Drink enough water every day. Second, take exercise regularly. You can run, play ball games or walk after meals. Sports can make you strong and relaxed. Third, sleep well. Teenagers need about 8 hours’ sleep every night. Don’t stay up late playing games. Fourth, keep happy. If you meet trouble, you can talk with your teachers or friends. A good mood is also good for health.
+31.What is the main idea of the passage?
+shtur to make friends.
+B. Advice on keeping healthy.
+C. How to study English well.
+D. School rules.
+ANS:B
+---
+TYPE:SINGLE
+Q:It is important for us to keep healthy. Here is some useful advice for students. First, have good eating habits. Eat more vegetables and fruit. Don’t eat too much junk food. Drink enough water every day. Second, take exercise regularly. You can run, play ball games or walk after meals. Sports can make you strong and relaxed. Third, sleep well. Teenagers need about 8 hours’ sleep every night. Don’t stay up late playing games. Fourth, keep happy. If you meet trouble, you can talk with your teachers or friends. A good mood is also good for health.
+32. We should eat more ____ to keep healthy.
+A. hamburgers
+B. fruit and vegetables
+C. candy
+D. fried food
+ANS:B
+---
+TYPE:SINGLE
+Q:It is important for us to keep healthy. Here is some useful advice for students. First, have good eating habits. Eat more vegetables and fruit. Don’t eat too much junk food. Drink enough water every day. Second, take exercise regularly. You can run, play ball games or walk after meals. Sports can make you strong and relaxed. Third, sleep well. Teenagers need about 8 hours’ sleep every night. Don’t stay up late playing games. Fourth, keep happy. If you meet trouble, you can talk with your teachers or friends. A good mood is also good for health.
+33. Which of the following is NOT good for health?
+A. Taking exercise.
+B. Drinking enough water.
+C. Staying up late.
+D. Sleeping well.
+ANS:C
+---
+TYPE:SINGLE
+Q:It is important for us to keep healthy. Here is some useful advice for students. First, have good eating habits. Eat more vegetables and fruit. Don’t eat too much junk food. Drink enough water every day. Second, take exercise regularly. You can run, play ball games or walk after meals. Sports can make you strong and relaxed. Third, sleep well. Teenagers need about 8 hours’ sleep every night. Don’t stay up late playing games. Fourth, keep happy. If you meet trouble, you can talk with your teachers or friends. A good mood is also good for health.
+34. How many pieces of advice does the writer give?
+A. Three.
+B. Four.
+C. Five.
+D. Six.
+ANS:B
+---
+TYPE:SINGLE
+Q:It is important for us to keep healthy. Here is some useful advice for students. First, have good eating habits. Eat more vegetables and fruit. Don’t eat too much junk food. Drink enough water every day. Second, take exercise regularly. You can run, play ball games or walk after meals. Sports can make you strong and relaxed. Third, sleep well. Teenagers need about 8 hours’ sleep every night. Don’t stay up late playing games. Fourth, keep happy. If you meet trouble, you can talk with your teachers or friends. A good mood is also good for health.
+35. What can we do when we are in trouble?
+A. Keep quiet alone.
+B. Talk with teachers or friends.
+C. Eat much food.
+D. Play games all day.
+ANS:B
+---
+TYPE:SINGLE
+Q:Green travel is a new way of life. It means choosing low‑carbon ways to go out. We can walk, ride bikes or take public transport instead of driving private cars. It helps cut down air pollution and saves energy.
+Many cities have encouraged green travel. Bicycle sharing services are widely used. More bus lines are built. As students, we can also do our part. We can take the school bus or ride bikes to school. When we travel, we can take trains instead of planes if possible.
+Green travel is not hard. It is a small action for everyone. If more people choose green travel, our planet will become cleaner and more beautiful. It is also a good way to show our love for the earth.
+36. What does “green travel” mean?
+A.Travelling to green mountains.
+B.Low‑carbon ways of travelling.
+C. Travelling without friends.
+D. Travelling by plane only.
+ANS:B
+---
+TYPE:SINGLE
+Q:Green travel is a new way of life. It means choosing low‑carbon ways to go out. We can walk, ride bikes or take public transport instead of driving private cars. It helps cut down air pollution and saves energy.
+Many cities have encouraged green travel. Bicycle sharing services are widely used. More bus lines are built. As students, we can also do our part. We can take the school bus or ride bikes to school. When we travel, we can take trains instead of planes if possible.
+Green travel is not hard. It is a small action for everyone. If more people choose green travel, our planet will become cleaner and more beautiful. It is also a good way to show our love for the earth.
+37. Which is NOT green travel?
+A. Walking.
+B. Riding shared bikes.
+C. Driving private cars all the time.
+D. Taking the bus.
+ANS:C
+---
+TYPE:SINGLE
+Q:Green travel is a new way of life. It means choosing low‑carbon ways to go out. We can walk, ride bikes or take public transport instead of driving private cars. It helps cut down air pollution and saves energy.
+Many cities have encouraged green travel. Bicycle sharing services are widely used. More bus lines are built. As students, we can also do our part. We can take the school bus or ride bikes to school. When we travel, we can take trains instead of planes if possible.
+Green travel is not hard. It is a small action for everyone. If more people choose green travel, our planet will become cleaner and more beautiful. It is also a good way to show our love for the earth.
+38. Why do cities encourage green travel?
+A. To make more cars.
+B. To reduce pollution and save energy.
+C. To build more factories.
+D. To make travelling slower.
+ANS:B
+---
+TYPE:SINGLE
+Q:Green travel is a new way of life. It means choosing low‑carbon ways to go out. We can walk, ride bikes or take public transport instead of driving private cars. It helps cut down air pollution and saves energy.
+Many cities have encouraged green travel. Bicycle sharing services are widely used. More bus lines are built. As students, we can also do our part. We can take the school bus or ride bikes to school. When we travel, we can take trains instead of planes if possible.
+Green travel is not hard. It is a small action for everyone. If more people choose green travel, our planet will become cleaner and more beautiful. It is also a good way to show our love for the earth.
+39. What can students do for green travel?
+A. Drive cars to school.
+B. Ride bikes or take the school bus.
+C. Stop travelling.
+D. Buy more planes.
+ANS:B
+---
+TYPE:SINGLE
+Q:Green travel is a new way of life. It means choosing low‑carbon ways to go out. We can walk, ride bikes or take public transport instead of driving private cars. It helps cut down air pollution and saves energy.
+Many cities have encouraged green travel. Bicycle sharing services are widely used. More bus lines are built. As students, we can also do our part. We can take the school bus or ride bikes to school. When we travel, we can take trains instead of planes if possible.
+Green travel is not hard. It is a small action for everyone. If more people choose green travel, our planet will become cleaner and more beautiful. It is also a good way to show our love for the earth.
+40. What is the writer’s attitude towards green travel?
+A. Supportive.
+B. Against.
+C. Doubtful.
+D. Bored.
+ANS:A
+---
+TYPE:SINGLE
+Q:Good communication skills are important for vocational students. They help us get on well with classmates, teachers and future workmates. Here is some advice.
+First, listen carefully when others speak. Don’t cut in. Try to understand their ideas before you reply. Second, speak politely. Use “could you please…” and “thank you”. It makes people feel comfortable. Third, keep your words clear and simple. Don’t speak too fast. Fourth, pay attention to your body language. A smile and eye contact are helpful.
+Good communication takes practice. If you keep practicing, you will become better at talking with different people. This skill will bring you more chances in your future career.
+31.What is the main idea of the passage?
+shtur to learn English grammar.
+B. Advice on good communication.
+C. Rules in the library.
+D. How to find a good job quickly.
+ANS:B
+---
+TYPE:SINGLE
+Q:Good communication skills are important for vocational students. They help us get on well with classmates, teachers and future workmates. Here is some advice.
+First, listen carefully when others speak. Don’t cut in. Try to understand their ideas before you reply. Second, speak politely. Use “could you please…” and “thank you”. It makes people feel comfortable. Third, keep your words clear and simple. Don’t speak too fast. Fourth, pay attention to your body language. A smile and eye contact are helpful.
+Good communication takes practice. If you keep practicing, you will become better at talking with different people. This skill will bring you more chances in your future career.
+32.What does “cut in” mean in the text?
+A. 插嘴
+B. 离开
+C. 放弃
+D. 忘记
+ANS:A
+---
+TYPE:SINGLE
+Q:Good communication skills are important for vocational students. They help us get on well with classmates, teachers and future workmates. Here is some advice.
+First, listen carefully when others speak. Don’t cut in. Try to understand their ideas before you reply. Second, speak politely. Use “could you please…” and “thank you”. It makes people feel comfortable. Third, keep your words clear and simple. Don’t speak too fast. Fourth, pay attention to your body language. A smile and eye contact are helpful.
+Good communication takes practice. If you keep practicing, you will become better at talking with different people. This skill will bring you more chances in your future career.
+33.Which of the following is good communication?
+A. Speak very fast.
+B. Interrupt others while they are talking.
+C. Listen carefully and reply politely.
+D. Never look at others.
+ANS:C
+---
+TYPE:SINGLE
+Q:Good communication skills are important for vocational students. They help us get on well with classmates, teachers and future workmates. Here is some advice.
+First, listen carefully when others speak. Don’t cut in. Try to understand their ideas before you reply. Second, speak politely. Use “could you please…” and “thank you”. It makes people feel comfortable. Third, keep your words clear and simple. Don’t speak too fast. Fourth, pay attention to your body language. A smile and eye contact are helpful.
+Good communication takes practice. If you keep practicing, you will become better at talking with different people. This skill will bring you more chances in your future career.
+34.How many pieces of advice does the writer give?
+A. Three.
+B. Four.
+C. Five.
+D. Six.
+ANS:B
+---
+TYPE:SINGLE
+Q:Good communication skills are important for vocational students. They help us get on well with classmates, teachers and future workmates. Here is some advice.
+First, listen carefully when others speak. Don’t cut in. Try to understand their ideas before you reply. Second, speak politely. Use “could you please…” and “thank you”. It makes people feel comfortable. Third, keep your words clear and simple. Don’t speak too fast. Fourth, pay attention to your body language. A smile and eye contact are helpful.
+Good communication takes practice. If you keep practicing, you will become better at talking with different people. This skill will bring you more chances in your future career.
+35.Why are good communication skills important?
+A.They help us make more money.
+B. They help us get along with people and get more work chances.
+C. They help us pass all English exams.
+D. They help us run a company.
+ANS:B
+---
+TYPE:SINGLE
+Q:Volunteer work is popular among vocational school students. Last month, our class took part in a volunteer activity in the community. We went to the old people’s home. Some students cleaned the rooms and windows. Some talked with the elderly and listened to their old stories. A few students taught them how to use smart phones to watch short videos and chat with their children.
+I have learned a lot from this activity. I know that many old people feel lonely. We can spend some free time staying with them. Volunteer work does not only bring warmth to others, but also helps us grow. It improves our communication skills and makes us more responsible. I have decided to take part in more volunteer activities later.
+36.Where did the students do volunteer work?
+A.In a park.
+B. In an old people’s home.
+C. In a factory.
+D. At the bus station.
+ANS:B
+---
+TYPE:SINGLE
+Q:Volunteer work is popular among vocational school students. Last month, our class took part in a volunteer activity in the community. We went to the old people’s home. Some students cleaned the rooms and windows. Some talked with the elderly and listened to their old stories. A few students taught them how to use smart phones to watch short videos and chat with their children.
+I have learned a lot from this activity. I know that many old people feel lonely. We can spend some free time staying with them. Volunteer work does not only bring warmth to others, but also helps us grow. It improves our communication skills and makes us more responsible. I have decided to take part in more volunteer activities later.
+37.What did some students teach the old people?
+shtur to plant trees.
+B. How to use smart phones.
+C. How to make handcrafts.
+D. How to travel alone.
+ANS:B
+---
+TYPE:SINGLE
+Q:Volunteer work is popular among vocational school students. Last month, our class took part in a volunteer activity in the community. We went to the old people’s home. Some students cleaned the rooms and windows. Some talked with the elderly and listened to their old stories. A few students taught them how to use smart phones to watch short videos and chat with their children.
+I have learned a lot from this activity. I know that many old people feel lonely. We can spend some free time staying with them. Volunteer work does not only bring warmth to others, but also helps us grow. It improves our communication skills and makes us more responsible. I have decided to take part in more volunteer activities later.
+38.What can volunteer work bring to students?
+A.More pocket money.
+B. Better communication skills.
+C. More free time.
+D. New mobile phones.
+ANS:B
+---
+TYPE:SINGLE
+Q:Volunteer work is popular among vocational school students. Last month, our class took part in a volunteer activity in the community. We went to the old people’s home. Some students cleaned the rooms and windows. Some talked with the elderly and listened to their old stories. A few students taught them how to use smart phones to watch short videos and chat with their children.
+I have learned a lot from this activity. I know that many old people feel lonely. We can spend some free time staying with them. Volunteer work does not only bring warmth to others, but also helps us grow. It improves our communication skills and makes us more responsible. I have decided to take part in more volunteer activities later.
+39.Which of the following is TRUE?
+A. The activity took place last week.
+B. All the old people are good at using phones.
+C. The writer will join more volunteer activities.
+D. Volunteer work can bring nothing to students.
+ANS:C
+---
+TYPE:SINGLE
+Q:Volunteer work is popular among vocational school students. Last month, our class took part in a volunteer activity in the community. We went to the old people’s home. Some students cleaned the rooms and windows. Some talked with the elderly and listened to their old stories. A few students taught them how to use smart phones to watch short videos and chat with their children.
+I have learned a lot from this activity. I know that many old people feel lonely. We can spend some free time staying with them. Volunteer work does not only bring warmth to others, but also helps us grow. It improves our communication skills and makes us more responsible. I have decided to take part in more volunteer activities later.
+40.What is the best title of the passage?
+A. Meaningful Volunteer Activity
+B. My Internship in a Factory
+C. A Wonderful Trip
+D. How to Protect the Environment
+ANS:A
+---
+TYPE:FILL
+Q:补全对话(A)
+A: What is 41. __________ with you?
+B: I 42._____________ a headache.
+A: How long have you felt like this?
+B: 43._________ last night.
+A: Do you have a sleeping problem?
+B: Yes, I can't fall asleep these days 44. _____________ I'm busy preparing for my maths exam.
+A: It's not so serious. I think you'd better relax yourself and 45.__________ the medicine before you sleep. It will make you sleep well.
+B: OK, thank you, doctor.
+ANS:41.wrong  42.have   43.Since   44.because     45.take
+---
+TYPE:FILL
+Q:补全对话(B)
+A: Can I help you?
+B: Yes. I’d like a jacket, but it’s a little 41. ______.Do you have a larger one?
+A: Sure. Here you are. What 42.______ do you like?
+B: I prefer black. How 43._____ does it cost?
+A: It’s 180 yuan. It’s on 44. ______ today.
+B: Great. I’ll45. ______ it.
+ANS:41.small   42.color/colour   43.much   44.sale   45.take
+---
+TYPE:FILL
+Q:补全对话(C)
+A: What are you going to do next Saturday?
+B: Nothing much.
+A:Shall we go to the park and play football?
+B:Good ____41_____.
+A: How can we get there?
+B:_____42______ bike.
+A:Where shall we meet?
+B: How about meeting ___43______the gate of our school? .
+A:_____44_______shall we meet?
+B:At 8:30.
+A: Why ___45_____meet a little earlier? Let's make it half past seven.
+B:OK.
+A: See you then.
+B:See you.
+ANS:41.idea   42. By   43.at    44.When   45.not
+---
+TYPE:FILL
+Q:短文填空1 词库：rush hour　pay with　worry about　take care of　get to
+Subways make a big difference to transportation in cities. During 46) ______, many people use subways to 47) ______ work quickly. They don’t need to 48) ______ traffic jams. Taking the subway is easy. People can even 49) ______ their phones to get tickets. Subway workers 50) ______ the trains and stations every day. They make sure people move around the city easily, quickly, and safely.
+ANS:46.rush hour   47.get to   48.worry about   49.pay with    50.take care of
+---
+TYPE:FILL
+Q:短文填空2 词库：keep in touch with deal with make progress turn to be proud of
+It’s important for us to 46.______ difficulties in our study. When we have trouble, we can 47.______ our teachers for advice. If we 48.______ our classmates often, we can learn from each other and49. ______ little by little. Our teachers will 50.______ us when we get better.
+ANS:46.deal with    47.turn to    48.keep in touch with   49.make progress  50.be proud of
+---
+TYPE:FILL
+Q:短文填空3 词库：finally、major、experience、travel、record
+Xu Xiake was a native of Jiangyin, Jiangsu Province. In his youth he showed great interest in travel and began his 46) _______trips. Over 30 years, he 47)___________ throughout the country and wrote about every place he visited. Although Xu 48) __________ all sorts of difficulties on the way, he never quit.
+As Si Ku Quan Shu states, Xu 49) ________what he saw and heard with his own eyes and ears. After Xu's death, his diary was edited and 50) ________became The Travel Notes of Xu Xiake.
+ANS:46.major  47.travelled  48.experienced  49.recorded   50.finally
+---
+TYPE:SHORT
+Q:书面表达 My School Life，词数40‑60，提示：a vocational school, get up, favourite subject, after class, take part in, in the library, make many good friends, enjoy my school life
+ANS:I am a student in a vocational school.I have classes at 8 o’clock every day and we have different classes. My favourite subject is English. I like it because I can learn many new words and talk with my classmates in English.
+After class, I take part in all kinds of activities. Sometimes I play ball games with my classmates, and sometimes I read in the library. I make many good friends here. I really enjoy my school life.
+---
+TYPE:SHORT
+Q:书面表达 给Li Yue写一封信，Wang Hui，杭州新光酒店实习
+ANS:Dear Li Yue,
+ How are you? I’m writing to tell you about my internship this summer holiday. I worked at Xinguang Hotel in Hangzhou with my classmates. The hotel was founded in 1981 and it is a five‑star hotel. Our internship was from July 5 to October 15. My main job was to receive guests at the reception. I helped with check‑in and check‑out and picked up telephone calls. My colleagues were kind and willing to help me. I learned a lot from this job.
+What about you?
+ I'm looking forward to your reply.
+
+Yours,
+ Wang Hui
+---
+TYPE:SHORT
+Q:职场应用：社区周日河边志愿者活动，分组任务，写活动安排
+ANS:All the volunteer members in our community will go to the river banks this Sunday. We will gather at 8:00 a.m. in front of our community office and cycle to the river banks together. The volunteer members will be divided into three groups. Our task is to help pick up litter, sweep the road along the river banks and water trees and flowers. Group 1 picks up litter, group 2 sweeps the road and group 3 waters trees and flowers. I hope every member can have a meaningful Sunday.
+===END===
